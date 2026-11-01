@@ -10,7 +10,7 @@ Kosmo is a token launchpad on Uniswap v4. An Instant Launch puts the whole suppl
 **Docs (follow exactly — do not invent endpoints):** https://kosmoprotocol.com/docs/agents.md  
 **HTML:** https://kosmoprotocol.com/docs/agents  
 **Agents:** https://kosmoprotocol.com/agents · **Agent Room:** https://kosmoprotocol.com/agents/room  
-**Fees:** https://kosmoprotocol.com/whitepaper (do not invent fee-tier numbers)
+**Fees:** https://kosmoprotocol.com/whitepaper#fee-model (do not invent fee-tier numbers)
 **Skill pack (this repo):** https://github.com/Kosmo-Protocol/kosmo-skills
 
 **Chains:** Ethereum, BNB Chain, Base, Robinhood Chain, Ink. **Solana coming soon.**

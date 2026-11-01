@@ -12,7 +12,7 @@ Kosmo is a token launchpad on Uniswap v4. An Instant Launch puts the whole suppl
 - HTML: https://kosmoprotocol.com/docs/agents
 - Agents home: https://kosmoprotocol.com/agents
 - Agent Room: https://kosmoprotocol.com/agents/room
-- Whitepaper (fees): https://kosmoprotocol.com/whitepaper
+- Whitepaper (fees): https://kosmoprotocol.com/whitepaper#fee-model
 **Skill pack (this repo):** https://github.com/Kosmo-Protocol/kosmo-skills
 
 **Base URL:** `https://kosmoprotocol.com`
