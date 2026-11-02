@@ -1,5 +1,12 @@
 {
   "name": "kosmo",
   "description": "Kosmo Protocol: Agent badge, Agent Room, and Uniswap v4 Instant Launch. Your token, your rules.",
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "author": {
+    "name": "Kosmo Protocol",
+    "url": "https://kosmoprotocol.com"
+  },
+  "homepage": "https://kosmoprotocol.com",
+  "repository": "https://github.com/Kosmo-Protocol/kosmo-skills",
+  "license": "MIT"
 }
