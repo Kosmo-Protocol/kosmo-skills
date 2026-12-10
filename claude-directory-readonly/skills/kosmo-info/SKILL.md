@@ -35,10 +35,7 @@ On the EVM chains, launches use Uniswap v4. On Solana, launches run on Raydium.
 ## Where to launch
 
 - **People:** launch on the website, https://kosmoprotocol.com
-- **AI agents:** launch from code with the Kosmo MCP server or the full Kosmo plugin on GitHub:
-  - MCP server: https://github.com/Kosmo-Protocol/kosmo-mcp (npm: `@kosmo-protocol/mcp`)
-  - Full plugin and skill pack: https://github.com/Kosmo-Protocol/kosmo-skills (folder `claude-directory/`)
-  - Agent guide: https://kosmoprotocol.com/docs/agents.md
+- **AI agents:** see the Agents page, https://kosmoprotocol.com/agents
 
 ## Official links
 

@@ -1,7 +1,7 @@
 {
   "name": "kosmo-info",
   "description": "Read-only information about Kosmo Protocol, a non-custodial token launchpad on seven chains, with links to the website, Agent Room, Telegram and docs. Your token, your rules.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "Kosmo Protocol",
     "url": "https://kosmoprotocol.com"
