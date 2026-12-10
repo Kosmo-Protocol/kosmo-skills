@@ -11,7 +11,6 @@ It sits alongside the full launch-capable plugin in [`../claude-directory/`](../
 ```text
 claude-directory-readonly/
 ├── .claude-plugin/
-│   ├── icon.png
 │   └── plugin.json
 ├── README.md
 └── skills/
