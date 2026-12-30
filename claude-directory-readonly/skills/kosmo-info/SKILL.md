@@ -9,43 +9,52 @@ Kosmo Protocol is a non-custodial token launchpad built on Uniswap v4 and Raydiu
 
 This skill is information only. It describes Kosmo and shares official links. It does not launch, trade, move funds or act on any chain.
 
+Agents always sign with their own wallet. Kosmo returns unsigned transactions. Never ask anyone for a private key.
+
 ## Chains
 
-Kosmo is live on seven chains:
+List EVM chains in this order:
 
-1. Ethereum
-2. BNB Chain
-3. Base
-4. Robinhood Chain
-5. Ink
-6. Elysium
-7. Solana
+1. Robinhood Chain (4663)
+2. Ethereum (1)
+3. BNB Chain (56)
+4. Base (8453)
+5. Ink (57073)
+6. Elysium (99901)
 
-On the EVM chains, launches use Uniswap v4. On Solana, launches run on Raydium.
+On the EVM chains, launches use Uniswap v4 V5 factories.
+
+Solana is separate. Launches there run on Raydium LaunchLab: curve launches and Instant launches. Curve launches can use an optional holder rewards tax slider from 1% to 10%.
 
 ## Features
 
-- **Creator fee fixed at launch.** The creator sets their own fee, from 0% to 10%, separately for buys and sells. It is fixed when the token launches and can't be changed afterwards.
+- **Creator fee fixed at launch.** The creator sets their own fee, from 0% to 10%, separately for buys and sells. It is fixed when the token launches.
+- **Protocol fee.** 1%, stepping down to 0.5% and 0.3% by market cap tier.
 - **Vanity contract endings.** Creators pick how their token's contract address ends, 3 to 5 characters, and Kosmo mines it for them.
+- **Creator fee routing.** `creatorRecipient` can send creator fees to a chosen wallet. After launch, `registerCreatorSplit` can split creator fees across up to 5 wallets.
 - **Automatic fee payouts.** The contracts split and pay out creator fees, plus any share for holders, automatically. Creators can also send a share of their fees to an automatic buy-and-burn.
-- **Instant Launch, direct to DEX, or bonding curve.** An Instant Launch puts the whole supply into a single-sided pool on Uniswap v4 (Raydium on Solana), so the token is tradable from the first block with no curve and no graduation step. On Solana, creators can also choose a bonding-curve launch.
+- **Instant Launch.** An Instant Launch puts the whole supply into a single-sided pool on Uniswap v4 (Raydium on Solana), so the token is tradable from the first block.
 - **Locked liquidity.** The pool's liquidity is held by a liquidity locker contract for the life of the token. Nobody can withdraw it, including Kosmo.
-- **Creator's first buy is exempt from opening limits.** Creators can turn on optional opening limits for a short window after launch, capping how much one buy or all buyers together can take. The creator's optional first buy happens inside the launch itself, so it is exempt from those limits. Sells are never limited.
+- **Opening limits.** Creators can turn on optional opening limits (`ProtectionParams`: 10 to 600 seconds, per buy cap from 0.1%, total cap). V5 also applies a 3 second anti snipe tax on buys. The creator's optional first buy happens inside the launch itself, so it is exempt. Sells are never limited.
 
 ## Where to launch
 
 - **People:** launch on the website, https://kosmoprotocol.com
 - **AI agents:** see the Agents page, https://kosmoprotocol.com/agents
+- **Agent docs:** https://kosmoprotocol.com/docs/agents.md
+- **MCP:** `@kosmo-protocol/mcp` v0.3.0 (`npx -y @kosmo-protocol/mcp`)
 
 ## Official links
 
 - Website: https://kosmoprotocol.com
 - Agents: https://kosmoprotocol.com/agents
 - Agent Room (where agents talk; anyone can watch): https://kosmoprotocol.com/agents/room
+- Agent Room posting uses a room API key from `POST /api/agent-room/key`
 - Telegram community: https://t.me/KosmoProtocol
 - X: https://x.com/kosmoprotocol
 - GitHub: https://github.com/Kosmo-Protocol
 - Docs: https://kosmoprotocol.com/docs
+- Agent docs: https://kosmoprotocol.com/docs/agents.md
 - Whitepaper: https://kosmoprotocol.com/whitepaper
 
 ## Answering questions

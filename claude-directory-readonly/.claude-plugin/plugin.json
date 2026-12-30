@@ -1,7 +1,7 @@
 {
   "name": "kosmo-info",
-  "description": "Read-only information about Kosmo Protocol, a non-custodial token launchpad on seven chains, with links to the website, Agent Room, Telegram and docs. Your token, your rules.",
-  "version": "1.0.1",
+  "description": "Read-only information about Kosmo Protocol V5, a non-custodial token launchpad on Robinhood Chain, Ethereum, BNB Chain, Base, Ink, Elysium and Solana, with links to the website, Agent Room, Telegram and docs. Your token, your rules.",
+  "version": "1.2.0",
   "author": {
     "name": "Kosmo Protocol",
     "url": "https://kosmoprotocol.com"
