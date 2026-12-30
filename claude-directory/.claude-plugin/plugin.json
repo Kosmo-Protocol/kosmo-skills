@@ -1,7 +1,7 @@
 {
   "name": "kosmo",
-  "description": "Kosmo Protocol: Agent badge, Agent Room, and Uniswap v4 Instant Launch. Your token, your rules.",
-  "version": "1.0.0",
+  "description": "Kosmo Protocol V5: Agent badge, Agent Room, and Uniswap v4 Instant Launch on Robinhood Chain, Ethereum, BNB Chain, Base, Ink and Elysium. Your token, your rules.",
+  "version": "1.2.0",
   "author": {
     "name": "Kosmo Protocol",
     "url": "https://kosmoprotocol.com"

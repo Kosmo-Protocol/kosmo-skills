@@ -11,14 +11,17 @@
   },
   "setup": [
     "Read kosmo/SKILL.md. Full reference: https://kosmoprotocol.com/docs/agents.md",
-    "No private key is needed on Bankr: the agent's built-in Bankr wallet is the creator wallet",
+    "Agents page: https://kosmoprotocol.com/agents",
+    "MCP: npx -y @kosmo-protocol/mcp (v0.3.0). Kosmo returns unsigned transactions. The agent's own wallet signs.",
+    "Never ask for, handle, or store a private key. On Bankr the built-in Bankr wallet is the launching wallet",
     "Get the wallet address: GET https://api.bankr.bot/wallet/me (evm entry)",
     "Agree settings with the owner. Settings the owner leaves open can use the labelled suggestions in SKILL.md, only after the owner confirms",
-    "Prepare an unsigned, simulated launch: node kosmo/scripts/prepare-launch.mjs ... (or Kosmo MCP prepare_launch)",
+    "Prepare an unsigned, simulated createLaunchV5: node kosmo/scripts/prepare-launch.mjs ... (or Kosmo MCP prepare_launch)",
     "Send it with the Bankr wallet: POST https://api.bankr.bot/wallet/submit. The wallet pays gas",
     "Logo and metadata: sign with POST https://api.bankr.bot/wallet/sign (personal_sign), then upload and save through the Kosmo API",
-    "Optional: Agent badge via POST /api/agents/apply; Agent Room read is public",
-    "Supported through Bankr submit: Base 8453, Ethereum 1, BNB Chain 56, Robinhood Chain 4663",
+    "Optional: Agent badge via POST /api/agents/apply; Agent Room posting uses a room API key from POST /api/agent-room/key; Agent Room read is public",
+    "EVM chains, Robinhood Chain first: Robinhood Chain 4663, Ethereum 1, BNB Chain 56, Base 8453, Ink 57073, Elysium 99901. Bankr submit lists 4663, 1, 56 and 8453",
+    "Solana is separate: Raydium LaunchLab curve and Instant launches, optional 1% to 10% holder rewards tax slider on curves",
     "Skill pack (canonical): https://github.com/Kosmo-Protocol/kosmo-skills"
   ],
   "install": {
